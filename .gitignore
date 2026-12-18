@@ -48,4 +48,6 @@ prompt.txt
 .env*.local
 
 # local PDF staging folder (batch-ingest input)
-/docs/
+/docs/*
+# …pero sí versionar la documentación en Markdown (plan, progreso, arquitectura)
+!/docs/*.md
